@@ -1,6 +1,13 @@
 ﻿using System;
+using System.ComponentModel.Design;
+using System.Globalization;
+using System.Reflection.Metadata;
 
-{
+/*OLÁ CARO AMIGO, ESTAREMOS MONTANDO UM MAPEAMENTO DOS ESTUDOS, TUDO QUE FOR FEITO APÓS SER
+VALIDADO SERÁ COMENTADO, E ASSIM SEGUIREMOS PARA PROXIMO PASSO. ESPERO QUE APRECIEM ESSE "DIARIO"
+VAMOS NESSA!.*/
+
+
     /*// Basico de inserir texto
     Console.WriteLine("Olá mundo!");
     Console.WriteLine("Vamos dar inicio a jornada!");
@@ -14,13 +21,19 @@
     //Verificar se deu certo.
     //ja adentramos o metodo de usar var nos textos com o $ a frente.
     Console.WriteLine($"Olá {nome}, seja bem vindo a jornada");
-    */
+    
+===========================**********************************=======================*/
 
-    //Aqui estamos estudando vetores, alem marcializar mais ainda CW e CR.
+
+
+
+
+    /*//Aqui estamos estudando vetores, alem marcializar mais ainda CW e CR.
 
     Console.WriteLine("Olá!\nInforme o seu nome, sua idade e seu sexo (M/F");
 
     //O executor entra com as onformações no metodo ReadLine, e as informações sao armzenadas no vetores.
+    //A definição da tecla para trocar vetor e definido no Split ' '
     string[] vet = Console.ReadLine().Split(' ');
     string nome = vet[0];
     //todo texto que não seja string usamos o .Parse para conversão.
@@ -37,6 +50,54 @@
             string estado = vett[1];
             double altura = double.Parse(vett[2]);
 
-            Console.WriteLine($"{nome}, você mora em {cidade.ToUpper() } - {estado.ToUpper()}, e tem {altura} cm.");
+            Console.WriteLine($"{nome}, você mora em {cidade.ToUpper(CultureInfo.InvariantCulture) } - {estado.ToUpper()}, e tem {altura} cm.");
+            
+    *****************************************=============================*************************************************/
 
+
+
+/*//Vamos testar operadores e comparativos.
+int v1 = 10;
+int v2 = 20;
+//usaremos boll para validar os coperativos.
+bool c1 = v1 > 10;
+bool c2 = v1 == 10;
+bool c3 = v2 <= 15;
+bool c4 = v2 >= 17;
+
+Console.WriteLine($"as afirmações são:\n{c1}\n{c2}\n{c3}\n{c4}");
+
+//LEMBRETE && = "E". || = "OU". ! = "NÃO".    SENDO ! > && > ||
+
+******************************================================********************************/
+
+
+//Estudando If Else
+
+string continuar = "S";
+
+while (continuar == "S")
+{
+    Console.WriteLine("Insira um número: ");
+    int valor = int.Parse(Console.ReadLine());
+
+    if (valor < 0)
+    {
+        Console.WriteLine("Seu número é negativo!");
+    }
+    else if (valor == 0)
+    {
+        Console.WriteLine("Seu número é zero!");
+    }
+    else
+    {
+        Console.WriteLine("Seu número é positivo!");
+    }
+
+    Console.WriteLine("Deseja jogar novamente? S/N");
+    continuar = Console.ReadLine().ToUpper();
 }
+
+Console.WriteLine("Programa encerrado!");
+
+
