@@ -1,7 +1,4 @@
 ﻿using System;
-using System.ComponentModel.Design;
-using System.Globalization;
-using System.Reflection.Metadata;
 
 /*OLÁ CARO AMIGO, ESTAREMOS MONTANDO UM MAPEAMENTO DOS ESTUDOS, TUDO QUE FOR FEITO APÓS SER
 VALIDADO SERÁ COMENTADO, E ASSIM SEGUIREMOS PARA PROXIMO PASSO. ESPERO QUE APRECIEM ESSE "DIARIO"
@@ -103,15 +100,38 @@ Console.WriteLine("Programa encerrado!");
 
 //Aprendendo e testando funções.
 
-Console.WriteLine("Insira 4 numeros");
-    Console.ReadLine();
-    int n1 = int.Parse(Console.ReadLine());
-    int n2 = int.Parse(Console.ReadLine());
-    int n3 = int.Parse(Console.ReadLine());
-    int n4 = int.Parse(Console.ReadLine();
+namespace Funcoes
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Insira 3 numeros");
+            int n1 = int.Parse(Console.ReadLine());
+            int n2 = int.Parse(Console.ReadLine());
+            int n3 = int.Parse(Console.ReadLine());
 
-    double resultado = Maior(n1, n2, n3, n4)
+            int resultado = maior(n1, n2, n3);
+            Console.WriteLine("O Maior número é: " + resultado);
+        }
 
-    Console.WriteLine("O Maior número é: " + resultado);
-                       
+        static int maior(int a, int b, int c)
+        {
+            int m;
+            if (a >= b && a >= c)
+            {
+                m = a;
+            }
+            else if (b >= a && b >= c)
+            {
+                m = b;
+            }
+            else
+            {
+                m = c;
+            }
+            return m;
+        }
+    }
+}
 
