@@ -74,7 +74,7 @@ Console.WriteLine($"as afirmações são:\n{c1}\n{c2}\n{c3}\n{c4}");
 
 //Estudando If Else
 
-string continuar = "S";
+/*string continuar = "S";
 
 while (continuar == "S")
 {
@@ -99,5 +99,19 @@ while (continuar == "S")
 }
 
 Console.WriteLine("Programa encerrado!");
+****************************-------------------------***********************/
 
+//Aprendendo e testando funções.
+
+Console.WriteLine("Insira 4 numeros");
+    Console.ReadLine();
+    int n1 = int.Parse(Console.ReadLine());
+    int n2 = int.Parse(Console.ReadLine());
+    int n3 = int.Parse(Console.ReadLine());
+    int n4 = int.Parse(Console.ReadLine();
+
+    double resultado = Maior(n1, n2, n3, n4)
+
+    Console.WriteLine("O Maior número é: " + resultado);
+                       
 
