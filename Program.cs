@@ -102,7 +102,7 @@ Console.WriteLine("Programa encerrado!");
 
 //Aprendendo e testando funções.
 
-namespace Funcoes
+/*namespace Funcoes
 {
     class Program
     {
@@ -133,7 +133,7 @@ namespace Funcoes
                 m = c;
             }
             return m;
-        }*/
+        }
    
     Console.WriteLine("Insira um numero: ");
     double n1 = double.Parse(Console.ReadLine(), CultureInfo.InstalledUICulture);
@@ -148,4 +148,54 @@ namespace Funcoes
 
     }
     }
+    }*/
+//**********************************-------------------------************************************/
+
+namespace Repeticao
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+
+            /*string continuar = "S";
+            while (continuar == "S"){
+
+            Console.WriteLine("Seja bem vindo ao jogo de dados, como vamos chamar você?");
+            string nome = Console.ReadLine();
+            Console.WriteLine($"{nome}, quantos dados você vai jogar?");
+            int n = int.Parse(Console.ReadLine());
+
+            for (int i = 1; i <= n; i++)
+            {
+                Console.WriteLine("Você tirou " + new Random().Next(1, 7)); }
+                Console.WriteLine("Outro jogador vai tentar te vencer? S/N");
+                continuar = Console.ReadLine().ToUpper();
+                Console.WriteLine("Nos vemos na proxíma!");}
+
+            
+            }*/
+        
+        string cc = "S";
+        while (cc == "S")
+        {
+        Console.WriteLine("Quantos números você quer somar?");
+        int n = int.Parse(Console.ReadLine());
+        int soma = 0;
+        for (int i = 1; i <= n; i++)
+            {
+            Console.WriteLine("Valor: #{0}", i);
+            int valor = int.Parse(Console.ReadLine());
+            soma += valor;
+            }
+
+            Console.WriteLine("A soma dos valores é: " + soma);
+            Console.WriteLine("Deseja somar outros números? S/N");
+            cc = Console.ReadLine().ToUpper();
+
+            Console.WriteLine("Nos vemos na proxíma!");
+        }
+        }
+    }
 }
+
